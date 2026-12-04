@@ -76,9 +76,6 @@ Sua execução depende das bibliotecas de controle dos
 manipuladores, da configuração da câmera e da conexão
 com os equipamentos físicos.
 
-##  Demonstração
-
-
 ##  Integrantes
 
 - Arthur Artiaga
