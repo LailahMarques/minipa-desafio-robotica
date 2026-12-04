@@ -13,7 +13,7 @@ em parceria com a Minipa.
 
 <div align="center">
   <img src="bancada.jpeg" alt="Banner" width="50%">
-
+</div>
 
 ## Sobre o projeto
 
