@@ -11,6 +11,10 @@ em parceria com a Minipa.
 ![Robótica](https://img.shields.io/badge/Robótica-Automação-orange)
 ![PUC Minas](https://img.shields.io/badge/PUC-Minas-blue)
 
+<div align="center">
+  <img src="Hello World!.jpeg" alt="Banner" width="50%">
+
+
 ## Sobre o projeto
 
 O projeto consiste em uma linha de produção automatizada
