@@ -62,8 +62,6 @@ das etiquetas.
 - Dois robôs Magician Lite
 - Garra mecânica
 - Ventosa
-- Esteira transportadora bidirecional
-- Dispositivos Poka Yoke
 - Sistema de reconhecimento de cores
 - Base de dados JSON
 
