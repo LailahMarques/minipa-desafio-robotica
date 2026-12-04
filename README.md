@@ -82,7 +82,7 @@ com os equipamentos físicos.
 - Daniel Reis
 - Laila Marques
 
-## 🎓 Informações acadêmicas
+##  Informações acadêmicas
 
 - Instituição: PUC Minas
 - Curso: Engenharia de Robótica
