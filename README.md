@@ -12,7 +12,7 @@ em parceria com a Minipa.
 ![PUC Minas](https://img.shields.io/badge/PUC-Minas-blue)
 
 <div align="center">
-  <img src="Hello World!.jpeg" alt="Banner" width="50%">
+  <img src="bancada.jpeg" alt="Banner" width="50%">
 
 
 ## Sobre o projeto
