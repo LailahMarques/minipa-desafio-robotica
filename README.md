@@ -8,7 +8,7 @@ Robótica Fixa, do curso de Engenharia de Robótica da PUC Minas,
 em parceria com a Minipa.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Robótica](https://img.shields.io/badge/Robótica-Automação-orange)
+![Robótica](https://img.shields.io/badge/Robótica-Automação-blue)
 ![PUC Minas](https://img.shields.io/badge/PUC-Minas-blue)
 
 <div align="center">
