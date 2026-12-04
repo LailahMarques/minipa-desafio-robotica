@@ -34,6 +34,18 @@ das etiquetas.
 - Realizar a montagem e o fechamento das embalagens.
 - Organizar os produtos finalizados por meio da paletização.
 
+##  Arquivos do repositório
+
+O repositório reúne os arquivos utilizados no desenvolvimento,
+na execução e na documentação do projeto.
+
+| Arquivo | Descrição |
+|---|---|
+| `README.md` | Documento de apresentação do repositório, contendo os objetivos, funcionamento, tecnologias utilizadas e informações sobre os integrantes. |
+| `bancada.jpeg` | Representação esquemática da bancada robótica |
+| `camerafinal.json` | Arquivo que armazena os dados utilizados pelo sistema de visão computacional para o reconhecimento das cores das etiquetas dos contêineres. |
+| `linha_producao_minipa.py` | Código principal desenvolvido em Python, responsável pelo controle dos dois braços robóticos, movimentação da esteira, seleção dos blocos, fechamento dos contêineres e paletização. |
+
 ## Funcionamento
 
 1. Coleta do contêiner vazio pelo robô da garra.
